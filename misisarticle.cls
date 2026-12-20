@@ -257,7 +257,7 @@
   \renewcommand{\tablename}{Таблица}%
 }
 
-\renewcommand{\thetable}{\Roman{table}}
+\renewcommand{\thetable}{\arabic{table}}
 
 \captionsetup[figure]{
   font={footnotesize},
@@ -287,7 +287,6 @@
 
 \renewcommand{\refname}{ЛИТЕРАТУРА}
 
-% Список литературы: заголовок по центру, [N] и текст на одной строке
 \makeatletter
 \renewenvironment{thebibliography}[1]{%
   \par\vspace{0.4\baselineskip}%
